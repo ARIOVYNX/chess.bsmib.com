@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chess.bsmib.com/sitemap.xml
